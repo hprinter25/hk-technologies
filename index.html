@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827">
+<meta name="description" content="HK Technologies — Computers, printers, repair services and bulk commercial printing.">
+<title>HK Technologies | Technology & Printing Solutions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#"><span class="brandmark">HK</span><span>HK <b>TECHNOLOGIES</b><small>Technology • Service • Printing</small></span></a>
+  <nav><a href="#departments">Departments</a><a href="#service">Repair & Service</a><a href="#printing">Bulk Printing</a><a href="#contact">Contact</a></nav>
+  <button class="cartbtn" id="cartOpen">Cart <span id="cartCount">0</span></button>
+</header>
+<section class="hero">
+  <div class="hero-copy"><p class="eyebrow">YOUR COMPLETE TECHNOLOGY & PRINTING PARTNER</p>
+    <h1>Products. Repairs.<br><em>Printing at scale.</em></h1>
+    <p>Computers, laptops, copier machines, printer parts, repair services and commercial printing — all under one roof.</p>
+    <div class="actions"><a class="btn primary" href="#departments">Explore Departments</a><a class="btn ghost" href="#printing">Request a Quote</a></div>
+    <div class="trust"><span>● New & Refurbished</span><span>● Service Requests</span><span>● Pan-India Courier</span></div>
+  </div>
+  <div class="hero-art"><div class="orb"></div><div class="device d1">▤<small>PRINT</small></div><div class="device d2">⌘<small>COMPUTE</small></div><div class="device d3">⚙<small>SERVICE</small></div><div class="hero-tag">HK / 01<br><b>ONE PLACE.<br>MANY SOLUTIONS.</b></div></div>
+</section>
+<div class="ticker"><span>COMPUTERS & LAPTOPS</span> ✳ <span>MACHINES & PRINTERS</span> ✳ <span>REPAIR & SERVICE</span> ✳ <span>BULK & COMMERCIAL PRINTING</span></div>
+<main>
+<section id="departments" class="section">
+  <div class="section-head"><div><p class="eyebrow">EXPLORE HK TECHNOLOGIES</p><h2>Four departments.<br><em>One destination.</em></h2></div><p class="muted">Choose a department to explore products, request service or submit a printing enquiry.</p></div>
+  <div class="dept-grid">
+    <article class="dept"><div class="dept-icon">▣</div><p class="number">01 / COMPUTING</p><h3>Computers<br>& Laptops</h3><p>Desktops, laptops, components and accessories. Browse New and Refurbished options.</p><a href="#computers">Explore department ↗</a></article>
+    <article class="dept"><div class="dept-icon">▤</div><p class="number">02 / MACHINES</p><h3>Machines<br>& Printers</h3><p>Copiers, office printers, small printers and model-wise machine parts.</p><a href="#machines">Explore department ↗</a></article>
+    <article class="dept"><div class="dept-icon">⚙</div><p class="number">03 / SUPPORT</p><h3>Repair<br>& Service</h3><p>Request installation, diagnosis, maintenance or repair from the service team.</p><a href="#service">Request service ↗</a></article>
+    <article class="dept accent"><div class="dept-icon">▧</div><p class="number">04 / PRINT STUDIO</p><h3>Bulk & Commercial<br>Printing</h3><p>From design to production, finishing, packing and courier dispatch.</p><a href="#printing">Get a quotation ↗</a></article>
+  </div>
+</section>
+<section id="computers" class="section tinted">
+ <div class="section-head"><div><p class="eyebrow">01 / COMPUTERS & LAPTOPS</p><h2>Find your next<br><em>work machine.</em></h2></div><div class="switch"><button class="active" data-kind="NEW">NEW</button><button data-kind="RC / REFURBISHED">RC / REFURBISHED</button></div></div>
+ <div class="product-tools"><input id="computerSearch" placeholder="Search computers, laptops, RAM, SSD..."><span class="muted">Sample catalogue layout — product listings and prices are managed after setup.</span></div>
+ <div class="product-grid" id="computerProducts"></div>
+</section>
+<section id="machines" class="section">
+ <div class="section-head"><div><p class="eyebrow">02 / MACHINES & PRINTERS</p><h2>Office machines.<br><em>Parts & supplies.</em></h2></div><div class="switch"><button class="active" data-kind="NEW" data-group="machine">NEW</button><button data-kind="RC / REFURBISHED" data-group="machine">RC / REFURBISHED</button></div></div>
+ <div class="chips" id="machineBrands"><button class="selected">All brands</button><button>Canon</button><button>Konica Minolta</button><button>Ricoh</button><button>Xerox</button><button>HP</button><button>Epson</button><button>Brother</button></div>
+ <div class="product-grid" id="machineProducts"></div>
+ <div class="parts-panel"><div><p class="eyebrow">MODEL-WISE PARTS CATALOGUE</p><h3>Find a machine part by its OEM details.</h3><p class="muted">Search by brand, exact model, official part name or OEM part number. Verified manufacturer names and part numbers will be added from genuine parts catalogues — no guessed codes.</p></div><a class="btn dark" href="#quote">Enquire about a part</a></div>
+</section>
+<section id="service" class="section tinted">
+ <div class="section-head"><div><p class="eyebrow">03 / REPAIR & SERVICE</p><h2>Expert support.<br><em>When you need it.</em></h2></div><p class="muted">Send a service request. A suitable available technician from the team may be assigned.</p></div>
+ <div class="service-layout"><div class="service-note"><div class="big-icon">⚙</div><h3>Repair, installation<br>& maintenance</h3><p>Copiers • Laser printers • Ink-tank printers • Computers • Laptops</p><div class="lead">Head of Service<br><b>Harinder Kumar</b></div><p class="muted small">Technician roster and phone numbers will be published after confirmation.</p></div>
+ <form class="form-card local-form" data-form="Service request"><h3>Request a service visit</h3><div class="fields"><label>Your name<input required name="name" placeholder="Full name"></label><label>Mobile number<input required name="phone" inputmode="tel" placeholder="10-digit mobile"></label><label>City / Area<input required name="area" placeholder="Where is the machine?"></label><label>Machine type<select name="machine"><option>Photocopier</option><option>Laser printer</option><option>Ink tank printer</option><option>Computer / Laptop</option><option>Other</option></select></label><label class="wide">Brand, model and problem<textarea required name="details" rows="3" placeholder="Tell us the machine model and issue"></textarea></label></div><button class="btn primary" type="submit">Prepare service request</button><p class="formhint">Test mode: requests are saved to the secure database. Customer orders are not enabled yet.</p></form></div>
+</section>
+<section id="printing" class="section">
+ <div class="section-head"><div><p class="eyebrow">04 / BULK & COMMERCIAL PRINTING</p><h2>Big ideas.<br><em>Print-ready results.</em></h2></div><p class="muted">Bulk quantities, custom sizes and specialist finishes. If a production process is not in-house, we arrange it through an external production partner.</p></div>
+ <div class="print-categories">
+  <div><b>01</b><h3>Paper & Publishing</h3><p>Bulk B&W / colour, books, magazines, catalogues, brochures, flyers, booklets, notes, manuals, diaries, calendars, NCR forms.</p></div>
+  <div><b>02</b><h3>Business & Office</h3><p>Business cards, letterheads, envelopes, bill books, receipt books, invoices, folders, certificates, ID cards and stationery.</p></div>
+  <div><b>03</b><h3>Large Format</h3><p>Flex, vinyl, banners, posters, standees, hoardings, backlit prints, signage, wallpaper, vehicle graphics and display boards.</p></div>
+  <div><b>04</b><h3>Labels & Stickers</h3><p>Product, barcode, QR, roll, sheet, waterproof, transparent, die-cut, vinyl, bottle, jar, packaging and security labels.</p></div>
+  <div><b>05</b><h3>Photo & Gifts</h3><p>Photo prints, enlargements, albums, canvas, frames, mugs, T-shirts, hoodies, cushions, caps, bags and custom gifts.</p></div>
+  <div><b>06</b><h3>Packaging</h3><p>Paper bags, shopping bags, product boxes, gift boxes, sleeves, wrappers, food packaging and branded packaging labels.</p></div>
+  <div><b>07</b><h3>Design Studio</h3><p>Logo and brand identity, artwork, DTP, typesetting, layout, photo editing, retouching, print-ready files, packaging and social creatives.</p></div>
+  <div><b>08</b><h3>Specialty & Finishing</h3><p>Offset, digital, screen, sublimation and UV printing; binding, lamination, folding, cutting, numbering, punching and coating.</p></div>
+ </div>
+ <div class="quote-wrap" id="quote"><div><p class="eyebrow">BULK ORDER / CUSTOM JOB</p><h3>Tell us what<br>you want to print.</h3><p>For 1,000, 2,000, 5,000, 10,000+ copies or any custom job, request a quotation. We will confirm pricing and delivery timeline before production.</p><p class="location">DELHI, INDIA <span>• Local pickup / delivery options to be configured</span><br><span>Outstation orders dispatched by post / courier.</span></p></div>
+ <form class="form-card local-form" data-form="Printing quotation"><h3>Request a quotation</h3><div class="fields"><label>Your name<input required name="name" placeholder="Full name"></label><label>Mobile / WhatsApp<input required name="phone" inputmode="tel" placeholder="Mobile number"></label><label>City<input required name="city" placeholder="Delhi or your city"></label><label>Printing category<select name="category"><option>Bulk document printing</option><option>Books / Magazine / Catalogue</option><option>Banner / Flex / Large format</option><option>Labels / Stickers</option><option>Photo / Mug / T-shirt / Gifts</option><option>Packaging</option><option>Designing / Artwork</option><option>Other custom printing</option></select></label><label>Quantity<input name="quantity" placeholder="e.g. 2,000 copies"></label><label>Size / Paper / Finish<input name="specs" placeholder="A4, 90 GSM, colour..."></label><label class="wide">Job details<textarea name="details" rows="3" placeholder="Share specifications, deadline and delivery address"></textarea></label><label class="wide">Upload artwork / print file<input id="artworkFile" type="file" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,.tif,.tiff" multiple></label><p class="formhint wide">PDF, Word, JPG, PNG, TIFF — maximum 15 MB per file. Files upload securely with your quotation request.</p></div><button class="btn primary" type="submit">Prepare quotation request</button><p class="formhint">Test mode: quotation requests and attached files are saved for admin review. No payment or confirmed order is created.</p></form></div>
+</section>
+<section class="section contact" id="contact"><p class="eyebrow">LET'S GET TO WORK</p><h2>One team for your<br><em>next big job.</em></h2><p>HK Technologies • Delhi, India</p><p class="muted">Full business address, phone, WhatsApp and social links will be added after confirmation.</p></section>
+</main>
+<footer><a class="brand" href="#"><span class="brandmark">HK</span><span>HK <b>TECHNOLOGIES</b><small>Technology • Service • Printing</small></span></a><span>© <span id="year"></span> HK Technologies. All rights reserved.</span><span>NEW • RC • SERVICE • PRINT</span><a href="/admin.html">Admin</a></footer>
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true"><div class="drawer-head"><h3>Your cart</h3><button id="cartClose" aria-label="Close">×</button></div><div id="cartItems" class="cart-items">Your cart is empty.</div><div class="drawer-foot"><b id="cartTotal">₹0</b><button class="btn primary" id="checkout">Continue</button><p class="formhint">Checkout and payment are not connected in this preview.</p></div></aside>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>

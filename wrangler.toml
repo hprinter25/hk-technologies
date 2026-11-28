@@ -1,0 +1,12 @@
+name = "hk-technologies-api"
+main = "worker.js"
+compatibility_date = "2026-11-28"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hk-technologies-db"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "hk-technologies-files"

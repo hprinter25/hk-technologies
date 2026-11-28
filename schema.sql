@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS requests (id INTEGER PRIMARY KEY AUTOINCREMENT, reference TEXT NOT NULL UNIQUE, kind TEXT NOT NULL CHECK(kind IN ('service','quotation')), name TEXT NOT NULL, phone TEXT NOT NULL, city TEXT, area TEXT, machine TEXT, category TEXT, quantity TEXT, specs TEXT, details TEXT, file_ids TEXT NOT NULL DEFAULT '[]', status TEXT NOT NULL DEFAULT 'new', created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS products (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT NOT NULL, department TEXT NOT NULL, condition TEXT NOT NULL, price TEXT NOT NULL DEFAULT 'Request price', sale INTEGER NOT NULL DEFAULT 0, created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP);
+CREATE INDEX IF NOT EXISTS idx_requests_created ON requests(created_at DESC);
+CREATE INDEX IF NOT EXISTS idx_requests_status ON requests(status);
