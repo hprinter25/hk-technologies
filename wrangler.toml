@@ -7,6 +7,4 @@ binding = "DB"
 database_name = "hk-technologies-db"
 database_id = "e7164539-0cee-4615-a154-19b9bdbcbc62"
 
-[[r2_buckets]]
-binding = "FILES"
-bucket_name = "hk-technologies-files"
+
